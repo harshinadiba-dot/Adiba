@@ -1,0 +1,6 @@
+{
+  "name": "RelaySwarm",
+  "description": "Autonomous emergency response and disaster supply chain logistics swarm powered by specialized collaborative AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
